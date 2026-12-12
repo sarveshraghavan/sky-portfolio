@@ -91,6 +91,11 @@ export function ProjectPostcards({ projects }: { projects: readonly Project[] })
                   <span className="postcard-category">{project.category}</span>
                   <strong>{project.name}</strong>
                   <span className="postcard-arrow"><Icon name="diagonal" /></span>
+                  <span className="postcard-meta">
+                    <span className="postcard-summary">{project.summary}</span>
+                    <span className="postcard-detail-row"><em>Stack:</em> {project.stack}</span>
+                    <span className="postcard-detail-row"><em>Result:</em> {project.result}</span>
+                  </span>
                 </span>
               </span>
             </button>
@@ -127,6 +132,8 @@ export function ProjectPostcards({ projects }: { projects: readonly Project[] })
               <p className="postcard-category">{selection.project.category}</p>
               <h3 id="project-detail-title">{selection.project.name}</h3>
               <p>{selection.project.description}</p>
+              <p className="project-detail-meta"><strong>Stack:</strong> {selection.project.stack}</p>
+              <p className="project-detail-meta"><strong>Result:</strong> {selection.project.result}</p>
               <div className="project-links">
                 {selection.project.links.map(({ label, href }) => (
                   <a href={href} key={href} target="_blank" rel="noreferrer">{label} <Icon name="diagonal" /></a>

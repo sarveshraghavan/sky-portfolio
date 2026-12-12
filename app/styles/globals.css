@@ -161,10 +161,10 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   position: absolute;
   inset: clamp(72px, 12svh, 144px) 0 auto;
   color: var(--ink);
-  font: 400 20.2cqw/.88 var(--display);
-  letter-spacing: -.065em;
+  font: 400 19.6cqw/.88 var(--display);
+  letter-spacing: -.04em;
   text-align: center;
-  text-indent: -.065em;
+  text-indent: -.04em;
   white-space: nowrap;
 }
 .hero-letter {
@@ -292,9 +292,10 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
 .hero-end p svg { width: 22px; height: 22px; }
 /* Section headings and page layout */
 .section-label {
-  color: var(--muted);
-  font: 600 12px/1.4 var(--mono);
-  letter-spacing: .12em;
+  color: var(--ink);
+  opacity: .72;
+  font: 700 13px/1.4 var(--mono);
+  letter-spacing: .14em;
   text-transform: uppercase;
 }
 .about {
@@ -312,8 +313,8 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   margin-top: 18px;
   font-size: clamp(58px, 7vw, 108px);
   font-weight: 700;
-  line-height: .92;
-  letter-spacing: -.06em;
+  line-height: .94;
+  letter-spacing: -.035em;
 }
 .about h2 .heading-accent { color: var(--about-accent); }
 .heading-word, .heading-letter { display: inline-block; }
@@ -323,8 +324,8 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   margin-inline: auto;
   font-size: clamp(24px, 3.1vw, 46px);
   font-weight: 600;
-  line-height: 1.16;
-  letter-spacing: -.036em;
+  line-height: 1.18;
+  letter-spacing: -.02em;
   text-wrap: pretty;
 }
 .statement-chunk { white-space: nowrap; }
@@ -339,6 +340,23 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   font-weight: 700;
 }
 .inline-link:hover, .footer-end a:hover { text-decoration: underline; text-underline-offset: .22em; }
+.about-proof {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 20px;
+  margin-top: 16px;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font: 600 13px/1.4 var(--mono);
+  letter-spacing: .04em;
+}
+.about-proof li + li::before {
+  content: "·";
+  margin-right: 20px;
+  opacity: .55;
+}
 .code-sketches {
   display: flex;
   justify-content: center;

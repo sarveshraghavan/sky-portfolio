@@ -3,6 +3,9 @@ export type Project = {
   name: string;
   category: string;
   color: "yellow" | "blue" | "accent";
+  summary: string;
+  stack: string;
+  result: string;
   description: string;
   image: { src: string; alt: string; width: number; height: number };
   links: readonly { label: string; href: string }[];
@@ -28,6 +31,9 @@ export const projects: readonly Project[] = [
     name: "Multimodal Claim Investigator",
     category: "Multimodal RAG",
     color: "blue",
+    summary: "Full-stack AI app for video, image, audio, and document evidence analysis.",
+    stack: "Gemini 2.5 Flash · Pinecone · ChromaDB · Multimodal RAG",
+    result: "Cross-modal retrieval & reranking generating cited investigation reports.",
     description:
       "Full-stack AI application for video, image, audio, and document evidence analysis. Built cross-modal retrieval and semantic search with chunking, reranking, Pinecone, ChromaDB, and Gemini multimodal embeddings to generate cited investigation reports using Gemini 2.5 Flash.",
     image: {
@@ -43,6 +49,9 @@ export const projects: readonly Project[] = [
     name: "Microsoft VidLearn",
     category: "Azure & Applied AI",
     color: "yellow",
+    summary: "Stateless AI video learning platform with summarisation, search, and quizzes.",
+    stack: "Azure Cosmos DB · FastAPI · React · PostgreSQL · Docker · Grafana",
+    result: "Deployed statelessly on Azure with Container Insights & Grafana monitoring.",
     description:
       "Stateless AI learning platform deployed on Azure (Cosmos DB) with LLM video summarisation, semantic search, and quiz generation. Built with FastAPI, React, PostgreSQL, and Docker, with Grafana and Azure Container Insights monitoring.",
     image: {
@@ -58,6 +67,9 @@ export const projects: readonly Project[] = [
     name: "Patient-First Health Advocate",
     category: "Agentic AI & Security",
     color: "accent",
+    summary: "Privacy-first AI health agent with OAuth token vault and biometric step-up.",
+    stack: "Auth0 Token Vault · Google Fit API · Gemini · SMS Alerts",
+    result: "Summarises health trends & sends threshold alerts with zero raw data stored.",
     description:
       "Privacy-first AI agent leveraging Auth0 Token Vault for secure OAuth token management and biometric step-up authentication. Integrates Google Fit APIs, sends SMS alerts on threshold breaches, and summarises trends with Gemini without storing raw data.",
     image: {
@@ -73,6 +85,9 @@ export const projects: readonly Project[] = [
     name: "PhishGuard AI Analyser",
     category: "Chrome Extension",
     color: "yellow",
+    summary: "Chrome Extension & API to detect Gmail phishing attempts in real time.",
+    stack: "Chrome Extension · Flask · Gemini 2.0",
+    result: "Generates structured Gemini 2.0 phishing risk reports inside Gmail.",
     description:
       "Chrome Extension and Flask API that detects Gmail phishing attempts and generates structured risk reports powered by Gemini 2.0.",
     image: {
@@ -88,6 +103,9 @@ export const projects: readonly Project[] = [
     name: "AI Classroom Monitoring",
     category: "Computer Vision",
     color: "blue",
+    summary: "Real-time classroom engagement & distraction analytics with REST backend.",
+    stack: "MediaPipe · YOLO · DeepFace · SQL · MongoDB",
+    result: "Temporal smoothing cut false positives with automated phone & distraction alerts.",
     description:
       "Real-time classroom analytics using MediaPipe, YOLO, and DeepFace with temporal smoothing to reduce false positives. Includes a REST API with SQL queries, MongoDB session metrics, and automated alerts for distraction and phone usage.",
     image: {
@@ -103,6 +121,9 @@ export const projects: readonly Project[] = [
     name: "Fraud Risk Detection (ML)",
     category: "Machine Learning",
     color: "accent",
+    summary: "Hybrid ensemble fraud detection model trained with gradient descent.",
+    stack: "Python · Epsilon Hybrid Ensemble · Gradient Descent",
+    result: "94% accuracy across 3 years of PayPal transaction data.",
     description:
       "Fraud detection model built with the Epsilon method (hybrid ensemble architecture) and gradient descent, achieving 94% accuracy across 3 years of PayPal transaction data.",
     image: {
@@ -118,6 +139,9 @@ export const projects: readonly Project[] = [
     name: "RAG Chatbot",
     category: "LLM & Vector Search",
     color: "blue",
+    summary: "Retrieval-augmented chatbot for local semantic document Q&A.",
+    stack: "TinyLlama-1.1B-Chat · e5-small-v2 · pgvector",
+    result: "Fast semantic chunk retrieval backed by PostgreSQL pgvector.",
     description:
       "Retrieval-augmented generation chatbot built with TinyLlama-1.1B-Chat and e5-small-v2 embeddings backed by pgvector for fast semantic retrieval.",
     image: {

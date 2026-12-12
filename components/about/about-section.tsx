@@ -14,6 +14,11 @@ export function AboutSection() {
           <CodeSketches />
         </div>
         <a className="inline-link" href="#work">See what I’ve built <Icon name="down" /></a>
+        <ul className="about-proof" aria-label="Highlights">
+          <li>3 clients signed</li>
+          <li>94% fraud model accuracy</li>
+          <li>7 months in production AI</li>
+        </ul>
       </div>
     </section>
   );
