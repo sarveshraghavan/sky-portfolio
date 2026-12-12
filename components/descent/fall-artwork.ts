@@ -4,19 +4,20 @@ export const canvasWidth = 520;
 export const canvasHeight = Math.round(canvasWidth * portrait.height / portrait.width);
 export const canvasPad = 46;
 // Head and hand positions are normalized to each sprite. The yo-yo uses the same hand coordinates.
-const release = { name: "release", src: "/images/aswin-space-release-scream.webp", head: 0.46, hand: [0.125, 0.433], string: 56, swing: -9 } as const;
-const spaceGlide = { name: "glide", src: "/images/aswin-space-glide-gasp.webp", head: 0.29, hand: [0.038, 0.580], string: 66, swing: 15 } as const;
+const release = { name: "release", src: "/images/sarvesh-fall-release.png", head: 0.674, hand: [0.134, 0.402], string: 56, swing: -9 } as const;
+const spaceGlide = { name: "glide", src: "/images/sarvesh-fall-glide.png", head: 0.488, hand: [0.055, 0.379], string: 66, swing: 15 } as const;
+const rollPose = { name: "roll", src: "/images/sarvesh-fall-roll.png", head: 0.224, hand: [0.250, 0.695], string: 73, swing: -14 } as const;
 export const poses = [
-  { name: "seated", src: "", head: 0.47, hand: [0.0742, 0.3703], string: 46, swing: 0 },
+  { name: "seated", src: "", head: 0.50, hand: [0.0455, 0.3774], string: 46, swing: 0 },
   release,
   spaceGlide,
-  { name: "roll", src: "/images/aswin-space-roll-scream.webp", head: 0.67, hand: [0.107, 0.398], string: 73, swing: -14 },
-  { ...spaceGlide, src: "/images/aswin-space-glide-bracing.webp", swing: 5 },
+  rollPose,
+  { ...spaceGlide, swing: 5 },
   { ...release, swing: -16 },
-  { name: "bank", src: "/images/aswin-fall-bank-scream.webp", head: 0.42, hand: [0.048, 0.46], string: 61, swing: -16 },
-  { name: "tumble", src: "/images/aswin-fall-tumble.webp", head: 0.75, hand: [0.90, 0.50], string: 50, swing: 15 },
-  { ...spaceGlide, src: "/images/aswin-space-glide-shout.webp", swing: 9 },
-  { name: "landing", src: "/images/aswin-fall-landing.webp", head: 0.53, hand: [0.052, 0.35], string: 45, swing: -25 },
+  { ...rollPose, name: "bank", string: 61, swing: -16 },
+  { name: "tumble", src: "/images/sarvesh-fall-tumble.png", head: 0.887, hand: [0.758, 0.839], string: 50, swing: 15 },
+  { ...spaceGlide, swing: 9 },
+  { name: "landing", src: "/images/sarvesh-fall-landing.png", head: 0.568, hand: [0.050, 0.327], string: 45, swing: -25 },
 ] as const;
 export const expressionScale = { seated: 0, release: 0.10, glide: 0, roll: 0.13, bank: 0.15, tumble: 0.07, landing: 0 };
 type ArtPlacement = { image: HTMLImageElement; offsetY: number; headShift: number };
@@ -57,7 +58,7 @@ export function paintPortrait(
   function paint({ image, offsetY, headShift }: ArtPlacement, incoming: boolean) {
     context.save();
     if (cutSeated && !incoming) {
-      context.setTransform(canvasWidth / portrait.width, 0, 0, canvasHeight / portrait.height, canvasPad, 0);
+      context.setTransform(canvasWidth / 1146, 0, 0, canvasHeight / 1372, canvasPad, 0);
       context.clip(silhouette);
     }
     const shiftY = offsetY * canvasHeight;
