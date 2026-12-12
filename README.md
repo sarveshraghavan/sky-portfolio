@@ -1,6 +1,6 @@
 # Sky Portfolio
 
-I’m Aswin Panengal, a software developer working in full-stack development and applied AI. I built Sky Portfolio as a one-page site where an illustrated character plays with a draggable yo-yo, then falls through the page as you scroll. Along the way, you can open project postcards, follow a flight path through my experience, and play a little Dino runner in the footer.
+I’m sarvesh raghavan, a software developer working in full-stack development and applied AI. I built Sky Portfolio as a one-page site where an illustrated character plays with a draggable yo-yo, then falls through the page as you scroll. Along the way, you can open project postcards, follow a flight path through my experience, and play a little Dino runner in the footer.
 
 **[View the live demo on Vercel](https://sky-portfolio-six.vercel.app/)**
 
