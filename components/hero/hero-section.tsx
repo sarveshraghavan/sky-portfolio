@@ -14,7 +14,7 @@ export function HeroSection() {
         <HeroTitle />
         <HeroCharacter />
         <div className="hero-end">
-          <p><Icon name="code" /> Software Developer</p>
+          <p><Icon name="code" /> AI &amp; LLM Engineer</p>
         </div>
       </section>
     </div>

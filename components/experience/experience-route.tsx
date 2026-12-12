@@ -14,6 +14,10 @@ const skillIcons = {
   FastAPI: { color: "#087e72", art: <><circle cx="12" cy="12" r="9.5" fill="currentColor" stroke="none" /><path d="m13.3 5.5-5 7h3.5l-1 6 5-8h-3.5z" fill="white" stroke="none" /></> },
   PostgreSQL: { color: "#31678d", art: <><ellipse cx="12" cy="5.5" rx="7" ry="3" /><path d="M5 5.5v13c0 4 14 4 14 0v-13M5 12c0 4 14 4 14 0" /></> },
   RAG: { color: "#64508a", art: <path d="m3 7 9-4 9 4-9 4-9-4zm0 5 9 4 9-4m-18 5 9 4 9-4" /> },
+  LangGraph: { color: "#1d5c4c", art: <><circle cx="6" cy="6" r="2.5" /><circle cx="18" cy="6" r="2.5" /><circle cx="12" cy="18" r="2.5" /><path d="M8.2 7.2 15.8 7.2M7.2 8.2l3.6 7.6M16.8 8.2l-3.6 7.6" /></> },
+  PyTorch: { color: "#c94626", art: <><path d="M12 3a9 9 0 1 0 6.4 2.6" /><circle cx="15.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" /></> },
+  TensorFlow: { color: "#d96b14", art: <path d="M12 3 4 7.5v3l5-2.8V21l3-1.7v-6.6l3 1.7V11l-3-1.7V7.7l5 2.8v-3Z" /> },
+  Docker: { color: "#1d63ed", art: <><path d="M3 13h18c-.5 4.2-3.7 7-8.5 7-4.5 0-8-2.5-9.5-7Z" /><path d="M6 10h3v3H6zm4 0h3v3h-3zm4 0h3v3h-3zm-4-3h3v3h-3z" /></> },
 };
 
 export function ExperienceRoute() {

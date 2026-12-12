@@ -8,7 +8,7 @@ export function WorkSection() {
       <div className="wrap">
         <header className="section-heading">
           <SectionTitle id="work-title" lines={[{ text: "Selected work", accent: "." }]} />
-          <p data-text-reveal="copy">From a drifting game inside VS Code to tools for working with data.</p>
+          <p data-text-reveal="copy">From multimodal RAG and agentic workflows to computer vision and ML systems.</p>
         </header>
         <ProjectPostcards projects={projects} />
       </div>

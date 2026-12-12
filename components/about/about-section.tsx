@@ -8,9 +8,9 @@ export function AboutSection() {
     <section className="about wrap" id="about" aria-labelledby="about-title">
       <div className="about-copy">
         <p className="section-label" data-text-reveal="copy">About me</p>
-        <SectionTitle id="about-title" lines={[{ text: "A life behind" }, { text: "the ", accent: "keyboard." }]} />
+        <SectionTitle id="about-title" lines={[{ text: "Built for the" }, { text: "long ", accent: "innings." }]} />
         <div className="about-story">
-          <AboutStatement text="I’m Aswin, a software developer working across full-stack development and applied AI. I build tools that take repetitive work off people’s plates, and small games that give them a reason to take a break." />
+          <AboutStatement text="I’m Sarvesh, an AI engineer working across LLM applications and backend systems. A demo wins the first over; reliability wins the match. I build the retrieval, guardrails and evals that keep models steady under pressure, so teams can trust AI with real work." />
           <CodeSketches />
         </div>
         <a className="inline-link" href="#work">See what I’ve built <Icon name="down" /></a>

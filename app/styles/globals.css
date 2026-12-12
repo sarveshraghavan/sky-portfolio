@@ -68,6 +68,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
 /* Header and hero scene */
 .hero-shell {
   position: relative;
+  overflow-x: clip;
   padding-top: var(--hero-top);
   background:
     linear-gradient(180deg, #f9fdff5c 0%, #eef8ff00 44%, var(--sky-opening) 100%),
@@ -160,10 +161,10 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   position: absolute;
   inset: clamp(72px, 12svh, 144px) 0 auto;
   color: var(--ink);
-  font: 400 28.2cqw/.88 var(--display);
-  letter-spacing: -.073em;
+  font: 400 20.2cqw/.88 var(--display);
+  letter-spacing: -.065em;
   text-align: center;
-  text-indent: -.073em;
+  text-indent: -.065em;
   white-space: nowrap;
 }
 .hero-letter {
@@ -200,8 +201,8 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
 .character-yoyo {
   position: absolute;
   /* Anchor the string to the fingertip in the transparent illustration. */
-  left: 7.42%;
-  top: 37.03%;
+  left: 4.33%;
+  top: 36.17%;
   width: 4.65%;
   height: 36.5%;
   translate: -50% 0;
@@ -468,7 +469,7 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   .hero-heading {
     inset-block-start: 22%;
     inset-inline: 0 33%;
-    font-size: min(19.6cqw, 35svh);
+    font-size: min(14.5cqw, 35svh);
     text-align: start;
   }
   .hero-character { inset-inline: 0 2%; justify-items: end; translate: none; }
@@ -487,6 +488,8 @@ section[id], footer[id] { scroll-margin-top: calc(var(--hero-top) + 8px); }
   .hero-name > span:nth-child(3) { --letter-start: -.17em; --letter-delay: 160ms; }
   .hero-name > span:nth-child(4) { --letter-start: .31em; --letter-delay: 240ms; }
   .hero-name > span:nth-child(5) { --letter-start: -.23em; --letter-delay: 320ms; }
+  .hero-name > span:nth-child(6) { --letter-start: .19em; --letter-delay: 400ms; }
+  .hero-name > span:nth-child(7) { --letter-start: -.25em; --letter-delay: 480ms; }
   .hero-heading:not([data-text-outside]) .hero-letter {
     animation: hero-letter-arrive var(--hero-arrival-duration) var(--letter-delay) cubic-bezier(.2, .65, .3, 1) backwards;
   }

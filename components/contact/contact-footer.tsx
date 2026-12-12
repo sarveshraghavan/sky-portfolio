@@ -29,7 +29,7 @@ export function ContactFooter() {
           <a href={`mailto:${profile.email}`}>{profile.email} <Icon name="diagonal" /></a>
           <div className="footer-socials">
             <a href={profile.github} target="_blank" rel="noreferrer">GitHub <Icon name="diagonal" /></a>
-            <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Icon name="diagonal" /></a>
+            {profile.linkedin ? <a href={profile.linkedin} target="_blank" rel="noreferrer">LinkedIn <Icon name="diagonal" /></a> : null}
           </div>
           <BackToTop />
           <DinoRunner />

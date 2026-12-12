@@ -7,7 +7,7 @@ import "./styles/experience.css";
 import "./styles/fall.css";
 
 export const metadata: Metadata = {
-  title: "Aswin Panengal — Portfolio Reel",
+  title: "Sarvesh Raghavan — AI & LLM Engineer",
   robots: { index: false, follow: false },
 };
 
