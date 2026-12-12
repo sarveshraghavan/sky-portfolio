@@ -18,8 +18,8 @@ export const profile = {
 export const portrait = {
   src: "/images/sarvesh-seated.png",
   alt: "Sarvesh Raghavan sitting in a black office chair, playing with a yo-yo",
-  width: 254,
-  height: 329,
+  width: 725,
+  height: 954,
 };
 
 export const projects: readonly Project[] = [
